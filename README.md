@@ -6,6 +6,7 @@ Measures the size ratio **sz** and the compression ratio **cr** of tetrahedral p
 
 1. Open an SEM image (TIFF, PNG or JPEG). The scale is read from the TIFF metadata when present; otherwise use *Find scale bar* or type nm per pixel.
 2. Choose the pose of a particle (apex up, two up, three up; keys 1–3) and click the particle near its centre. Correct the fitted lobe circles or patch tips by dragging if needed, and click a value on the figure to include or exclude it.
+   For the best accuracy, image at a magnification that gives at least 90 px per lobe radius; below that, cr reads about 0.02 low and sz up to about 0.01 low, and the page flags those particles.
 3. Save the table (CSV), the figure of a particle, or an overlay of all particles (PNG).
 
 ## How to cite
